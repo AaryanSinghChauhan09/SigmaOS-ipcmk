@@ -1,0 +1,14 @@
+[component]
+name = "SigmaOS-ipcmk"
+version = "0.1.0"
+description = "Create SysV and POSIX IPC resources (shared memory, semaphores, message queues) with faithful getopt diagnostics (util-linux ipcmk port)"
+kind = "cli-tool"
+license = "GPL-3.0-or-later"
+repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-ipcmk"
+
+[contract]
+provides = ["ipcmk"]
+depends_on = []
+
+[maturity]
+status = "implemented"
