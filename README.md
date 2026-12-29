@@ -1,4 +1,4 @@
-# ipcmk
+# SigmaOS-ipcmk
 
 > SigmaOS component: ipcmk
 

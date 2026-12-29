@@ -1,4 +1,4 @@
-# STATUS — ipcmk
+# STATUS — SigmaOS-ipcmk
 
 SigmaOS component: ipcmk — create SysV/POSIX IPC resources (util-linux port)
 

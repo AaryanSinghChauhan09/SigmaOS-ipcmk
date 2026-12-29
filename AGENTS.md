@@ -1,4 +1,4 @@
-# AGENTS.md — ipcmk
+# AGENTS.md — SigmaOS-ipcmk
 
 ## Build & Test
 
