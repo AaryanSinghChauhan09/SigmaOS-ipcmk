@@ -1,18 +1,40 @@
 # SigmaOS-ipcmk
 
-ipcmk(1)-compatible IPC resource creator: SysV shm/msg/sem via shmget/msgget/semget with random keys, POSIX shm_open/mq_open/sem_open, ul_parse_size suffix engine, strtos32 range check, octal mode parsing (util-linux ipcmk port)
+Create SysV and POSIX IPC resources (shared memory, semaphores, message queues) with faithful getopt diagnostics (util-linux ipcmk port)
 
-## Overview
-
-`SigmaOS-ipcmk` — ipcmk(1)-compatible IPC resource creator: SysV shm/msg/sem via shmget/msgget/semget with random keys, POSIX shm_open/mq_open/sem_open, ul_parse_size suffix engine, strtos32 range check, octal mode parsing (util-linux ipcmk port). It follows the fleet-wide
-engineering principles: single responsibility, fail-fast errors, secure
-defaults, AAA-tested code, and SigmaOS identity only.
+**Status:** implemented · GPL-3.0-or-later
 
 ## Component Contract
 
-See `COMPONENT.toml` for the machine-readable contract (`provides`,
-`depends_on`, maturity). See `AGENTS.md` for agent/contributor rules.
+- **Provides:** `ipcmk`
+- **Depends on:** none declared
+
+## Overview
+
+> SigmaOS component: SigmaOS-ipcmk
+
+## Overview
+
+SigmaOS component: ipcmk — create SysV/POSIX IPC resources (util-linux port)
+
+## Development
+
+See [SigmaOS Development Guide](https://github.com/AaryanSinghChauhan09/SigmaOS/wiki/Development) for general development guidelines.
+
+```sh
+./tools-sigmaos.sh build
+./tools-sigmaos.sh test
+./tools-sigmaos.sh run --help
+```
+
+## License
+
+GPL-3.0-or-later — Free and Open Source Software.
+© SigmaOS Contributors
 
 ## See Also
 
-- [SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS) — fleet connector and registry
+- [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-ipcmk)
+- [README](../README.md) · [AGENTS](../AGENTS.md) · [COMPONENT.toml](../COMPONENT.toml)
+- [SigmaOS Fleet Registry](https://github.com/AaryanSinghChauhan09/SigmaOS)
+- [SigmaOS Documentation](https://github.com/AaryanSinghChauhan09/SigmaOS/wiki)
