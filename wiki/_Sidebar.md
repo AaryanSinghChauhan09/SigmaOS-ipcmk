@@ -1,6 +1,7 @@
 ## SigmaOS-ipcmk
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-ipcmk — Development Plan
 - [ipcmk_Wiki](ipcmk_Wiki.md) — SigmaOS-ipcmk Component Wiki
 
 ## Fleet
